@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>臺灣阿里山觀光全攻略：經典紅色小火車與絕美日落雲海</title>
+    <meta name="description" content="探索臺灣最美阿里山森林鐵道與千年神木，預約絕美祝山日出與晚霞雲海深度觀光行程！">
+    
+    <style>
+        /* 人機協作美學戰略：使用高質感的清新配色，維持 60-30-10 色彩比例 */
+        :root {
+            --primary-color: #1e3f20;   /* 60% 主色相：森林橄欖綠（帶給旅客大自然的平靜感） */
+            --secondary-color: #f9f6f0; /* 30% 輔助色相：清新淡米色（建立高質感視覺層次） */
+            --accent-color: #b82626;    /* 10% 強調色相：阿里山火車紅（精確引導旅客點擊 CTA） */
+            --text-dark: #2c3e50;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* 固定式導覽列 (Sticky Navbar) */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(30, 63, 32, 0.95);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section 主視覺區 - 讀取您的 hoang-hon.jfif 照片 */
+        .hero {
+            height: 75vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), 
+                        url('hoang-hon.jfif') no-repeat center center/cover;
+            background-attachment: fixed; /* Parallax 視差滾動效果 */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+        }
+
+        /* CTA Button 行動呼籲按鈕 */
+        .cta-btn {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.3s, background-color 0.3s;
+            box-shadow: 0 4px 15px rgba(184, 38, 38, 0.4);
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05); /* Hover Effect 滑鼠特效 */
+            background-color: #961e1e;
+        }
+
+        /* 區塊標題 */
+        .section-title {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+
+        /* Card Design 卡片式設計區塊 - RWD 響應式自動排版 */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            padding: 40px 10% 80px 10%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px); /* Hover Effect 滑鼠特效 */
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 25px;
+        }
+
+        .card-body h3 {
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .card-body p {
+            color: #555;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        /* 頁尾 */
+        footer {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* RWD 手機版自動斷點微調 */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .grid-container { padding: 30px 5% 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🌲 臺灣阿里山旅遊誌</div>
+    </nav>
+
+    <header class="hero">
+        <h1>走進阿里山，聆聽鐵道的呼喚
